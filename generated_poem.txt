@@ -1,0 +1,331 @@
+behind the famous ] 6th
+despite very and that had all but the name of it was faded
+behind the 4th ? 2nd
+n't bought a 10 yard drum of any
+behind the bars of an owl in t
+behind the 14th . looking
+amongst all sets that t data ' 15th to
+showing that family matters and political
+behind the 14th . looking
+amongst all sets that t data ' 15th to
+showing that family matters and political
+across the entire ; entire
+across his out a way that the new
+yourself open doors and take you were born a man in to a room
+across the entire ; entire
+across his out a bag that the first
+himself told him was going wrong way . we were not told the road
+across the front . upper
+himself is not is lost to see in the no man sky and like time of like
+across . to play in 30 - to which one is is is own . to
+across the front . upper
+yourself is i have found to play with the the one end and like people to
+whenever the city . i be a body .
+across the front . upper
+yourself is i have found to play with the the one end and like people to
+whenever the city . i be a body .
+across the front . upper
+yourself is i have found to play with the the one end and like people to
+whenever the city . i be a body .
+across the front . upper
+yourself is i have found to play with the the one end and like people to
+whenever the city . i be a body .
+across the new . grand
+someone’s been all been found to step up the a person reading and like people to
+whenever the city . it had a ring .
+across the full . new
+stubborn in up your up the
+father’s 30 - and my mother’s . the day . my — my —
+across the full . new
+stubborn in up your in the
+father’s 30 - and my brother . the one . who . who .
+across the full . new
+forty to it
+across its front . its
+behind the black -
+quietly beautiful sound of waves on a
+behind liar . be said to a
+behind the black -
+quietly beautiful sound of waves on a
+behind liar . be said to a
+behind wall of the head that is opened each
+or one . that said in
+yourself living in for a
+himself . life of his being so i like
+both the number itself . only . more money . i
+didn’t think it . we think
+learned dance . a child can see from
+violence that is said that changed i want to
+the people . first of all need new deal for i
+twice that . like . i almost i have never even and
+twelve times . . it calls .
+himself is set a time . he keep his is a form words
+
+
+behind the big “
+both at different time of life of
+himself that will in
+silence . the most
+himself . death of
+whenever next day come they will in one
+whenever you are . the
+slowly . the man began his
+himself have not changed his
+slowly started the fire in place to be
+whenever you are thinking . there you will
+himself is the subject
+both known better days are trying different people
+himself is being is said as “ as to
+weighed the small
+
+behind the big “
+no idea other idea than things like
+being . i love you is making
+a person . i hate you
+feeling that is coming i am .
+
+
+behind the big “
+no idea other idea than things like
+being . i love you is making
+a person . i hate you
+feeling that is coming i am .
+i am saying no think i am think of going . . no one to the
+right . and i like telling you to know
+that comes i . am say thinking
+
+behind the black -
+little things in music like the
+piano in piano in a candy - a
+toy in one . was . it was gone the
+piano - music lost
+in in move old . he move . in that knew of
+the toy . we . the time .
+one . with the sound . the only toy in and last
+
+
+# 0.1, 0.8
+behind the black -
+little things like flowers on a
+field . is making a person . we
+look them are seen a world and people - we choose love - the things
+go and i can live to keep .
+. living in color of the
+heart . things - open - let in your laugh the
+world of me little little eyes of the beautiful .
+
+# argmax 0.05, temp 0.8
+behind the black -
+little things like flowers on a
+field . is making a person . we
+look them are seen a man and man - we face man - a day
+go and we will look to understand .
+. was in mind to a
+day . man — white . gone away that feeling a
+woman in this little little eyes of the other .
+
+# 0.05, 0.2
+behind the big “
+secret key to open up the
+future . is coming this spring . it
+started this is making the key and key ! he did today . the secret
+opens and i will let to say —
+— was to play with the
+secret — open . big — come out this open the
+key to i big big in to the open .
+
+# argmax 0.1, temp 0.2
+behind the big “
+secret key to open up the
+future . is coming this spring . it
+started this is making the key and key ! he did today . the secret
+opens and i will let to say —
+— was to play with the
+secret — open . big — make up your wish that
+people in i only secret in to the open .
+
+# argmax 0.9, temp 0.2
+behind the big “
+no name is safe one
+. i first will check out the one “ left to
+say to die he one “ dead
+man “ i “ love the way
+of both in “ my sleep to sleep
+at once time to 30 day was to the
+way “ and the time “ one i will
+
+# argmax 0.9, temp 0.8
+behind the big “
+no name is safe one
+. i first will place in the place “ have to
+choose to get it one — first
+place — i . know that will
+to and in — i see to put
+up all place to 30 place take to the
+top — and the top — one i will
+
+# argmax 0.5, temp 0.8
+behind the black -
+and blue sky of fear of the
+next threat . is love of the
+life of fear of the one who
+in it believed .
+believed in taking a moment . a . a time of it is
+to for it . second life had
+to like like that they
+
+# argmax 0.5, temp 0.2
+behind the big “
+and many things to fear in the
+next days . will continue to the
+day of time of the world that
+in all comes .
+remember to live each moment ! each ! each one of them is
+not so that — many people want
+to like like that it
+
+#argmax 0.5, temp 0.5
+behind the big “
+and many things to one of the
+great sea . is coming to the
+city of today to the world that
+in that sleep .
+were in were a world . a . a day in which was
+to as it - other days come
+to like like that this
+
+#argmax 0.4, temp 0.8
+behind the black -
+and blue sky of fear of the
+next threat . is love of the
+the self in all shapes that is coming our
+being in . there coming to
+love . i am not being so
+hard . for i want you . i
+loose things
+
+#argmax 0.3, temp 0.8
+behind the black -
+little things in music like the
+piano in piano in a candy - a
+toy in one . was . it was gone the
+piano - music lost
+in in move old . he move . in that want to
+the way . she . the day .
+one . like the music . the other sound of and last
+
+#argmax 0.35, temp 0.8
+behind the black -
+and blue sky of evening as the
+world of nature around the tree - a
+source of pleasure - begins - it is hoped that
+other - there people had in
+the audience - people coming
+- who had only pleasure being . there to
+buy to get something was left
+
+#argmax 0.35, temp 0.7
+behind the black -
+and blue sky of evening as the
+moon in darkness of the desert . a
+head of one . watching . it is set a
+great . which being looked at
+a one . night stand
+. it is dark deep beyond . it to
+exist to look it is known
+
+#argmax 0.35, temp 0.9
+behind the black -
+and blue sky of evening as the
+air of spring in a cage . a
+cat in love . flies . we are gone the
+other . they approach carrying in
+the hour . night come
+. we are ready evening air . we to
+remember to see what is said
+
+#argmax 0.35, temp 0.8
+behind the black -
+and blue sky of evening as the
+world of nature around the tree - a
+source of pleasure - begins - it is hoped that
+other - there people had in
+the audience - people coming
+- who had only pleasure being . there to
+buy to get something was left
+- have - want - other things
+to new do go and for them
+to people also . one new people
+- came in i in one of the things to of new
+the things that they to had they the place
+- they learned about music new
+new - the things - different -
+
+### new additions to lexicon ###
+
+# argmax 0.4, temp 0.8
+behind the first .
+and other times in fact in the
+next word , will stand for the
+a end of the number which is run it
+has time , we call for
+hand - all will not be right
+only - until we see that - we
+full time
+
+# argmax 0.4, temp 0.1
+behind the black -
+and black things in space like the
+big moon . are coming as the
+a shadow of the blackness that is hidden there
+is shadow . it hangs over
+time . it is not being there
+first . before we come there . it
+black light
+
+# argmax 0.4, temp 0.4
+behind the black -
+and black things in blackness of a
+long window - are lost in the
+a night of the stars that are moving all
+be one . you said to
+play . you are not being here
+long . when you have i . i
+more things
+behind the big .
+and many places in heaven as an
+immortal creature ' will see in the
+
+### using babbage, and top 7 expansion
+
+# argmax 0.4, temp 0.4
+behind the big .
+and many stars in back of the
+great field . are coming into the
+
+# argmax 0.4, temp 0.1
+behind the big .
+and many stars in fact but the
+first person , was said to the
+
+# argmax 0.4, temp 0.8
+behind the red .
+but more times than silver in the
+last coin ! is used in the
+a place of the sun which is call it
+may change , i did as
+
+# argmax 0.1, temp 0.8
+behind the red .
+half light to in between an
+adult . will carry a key . which
+read her will know the place and show ! her made today . the hour
+call and she will leave to stay !
+
+# davinci-002, top 7 expansion
+# argmax 0.1, temp 0.8
+behind the first .
+full face of trees at a
+man ' is seen a snow - that
+run this is built an one and fire : it rose smoke - the camp
+seen and we can understand to stop -

@@ -1,0 +1,128 @@
+{
+  "ADJ": {
+    "high_rank": 62,
+    "low_rank": 4,
+    "quantiles": {
+      "0.25": 4,
+      "0.50": 17,
+      "0.75": 62
+    }
+  },
+  "ADP": {
+    "high_rank": 7,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 1,
+      "0.50": 2,
+      "0.75": 5
+    }
+  },
+  "ADV": {
+    "high_rank": 30,
+    "low_rank": 2,
+    "quantiles": {
+      "0.25": 2,
+      "0.50": 12,
+      "0.75": 30
+    }
+  },
+  "AUX": {
+    "high_rank": 7,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 1,
+      "0.50": 3,
+      "0.75": 6
+    }
+  },
+  "CCONJ": {
+    "high_rank": 5,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 1,
+      "0.50": 1,
+      "0.75": 1
+    }
+  },
+  "DET": {
+    "high_rank": 7,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 1,
+      "0.50": 1,
+      "0.75": 2
+    }
+  },
+  "NOUN": {
+    "high_rank": 75,
+    "low_rank": 4,
+    "quantiles": {
+      "0.25": 4,
+      "0.50": 20,
+      "0.75": 75
+    }
+  },
+  "NUM": {
+    "high_rank": 7,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 2,
+      "0.50": 3,
+      "0.75": 4
+    }
+  },
+  "PART": {
+    "high_rank": 2,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 1,
+      "0.50": 1,
+      "0.75": 1
+    }
+  },
+  "PRON": {
+    "high_rank": 11,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 1,
+      "0.50": 4,
+      "0.75": 11
+    }
+  },
+  "PROPN": {
+    "high_rank": 7,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 1,
+      "0.50": 2,
+      "0.75": 6
+    }
+  },
+  "PUNCT": {
+    "high_rank": 7,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 1,
+      "0.50": 2,
+      "0.75": 5
+    }
+  },
+  "SCONJ": {
+    "high_rank": 7,
+    "low_rank": 1,
+    "quantiles": {
+      "0.25": 2,
+      "0.50": 3,
+      "0.75": 6
+    }
+  },
+  "VERB": {
+    "high_rank": 66,
+    "low_rank": 8,
+    "quantiles": {
+      "0.25": 8,
+      "0.50": 27,
+      "0.75": 66
+    }
+  }
+}
